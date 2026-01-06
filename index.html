@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My 30-Day MERN Journey | Jaspreet Singh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bgMain: '#FFF8F1',
+                        primary: '#8B5E3C',
+                        secondary: '#E09F3E',
+                        accent: '#F2CC8F',
+                        customText: '#3A2E2A',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #FFF8F1; color: #3A2E2A; scroll-behavior: smooth; }
+        .timeline-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .nav-link:hover { color: #E09F3E; }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md px-6 py-4 flex justify-between items-center border-b border-accent">
+        <div class="flex items-center gap-3">
+            <img src="https://appsc.gndec.ac.in/sites/default/files/gne_logo.png" alt="GNDEC Logo" class="h-10 w-auto">
+            <span class="font-bold text-lg text-primary hidden sm:block">Jaspreet Singh | GNDEC</span>
+        </div>
+        <div class="space-x-6 font-medium text-primary">
+            <a href="#about" class="nav-link">Project</a>
+            <a href="#diary" class="nav-link">Diary</a>
+            <a href="#learnings" class="nav-link">Learnings</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 px-6 text-center bg-gradient-to-b from-accent/20 to-bgMain">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-primary mb-4">30 Days of MERN</h1>
+        <p class="text-xl text-customText max-w-2xl mx-auto italic">
+            "From learning React hooks to broadcasting real-time messages — a journey through the Chatty Application development."
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+             <span class="px-4 py-2 bg-secondary text-white rounded-full text-sm font-semibold">June 23 — July 22</span>
+             <span class="px-4 py-2 bg-primary text-white rounded-full text-sm font-semibold">MERN Stack + Socket.io</span>
+        </div>
+    </header>
+
+    <!-- Project Overview -->
+    <section id="about" class="max-w-6xl mx-auto py-16 px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-accent">
+                <!-- Using an emoji/svg based representation since no screenshot is available -->
+                <div class="bg-primary p-12 text-white text-center">
+                    <i class="fas fa-comments text-8xl mb-4 text-accent"></i>
+                    <h3 class="text-2xl font-bold">"Chatty" App</h3>
+                    <p class="mt-2 opacity-80">Real-Time Messaging Platform</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold text-primary mb-6">About the Project</h2>
+                <p class="mb-4 leading-relaxed">
+                    The <strong>Chatty Real-Time Application</strong> is a robust messaging platform designed to facilitate seamless communication. Built on the <strong>MERN Stack</strong>, it leverages <strong>Socket.io</strong> for instantaneous bidirectional data flow.
+                </p>
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-2 text-customText">
+                        <i class="fas fa-check-circle text-secondary"></i> <strong>Real-Time:</strong> Messages delivered in < 1s latency.
+                    </li>
+                    <li class="flex items-center gap-2 text-customText">
+                        <i class="fas fa-check-circle text-secondary"></i> <strong>Secure:</strong> Bcrypt hashing and JWT authentication.
+                    </li>
+                    <li class="flex items-center gap-2 text-customText">
+                        <i class="fas fa-check-circle text-secondary"></i> <strong>Interactive:</strong> Online status tracking & typing indicators.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Diary Section -->
+    <section id="diary" class="bg-accent/10 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-primary mb-12 italic">The 30-Day Developer Diary</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Week 1 -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-secondary border-b-2 border-secondary pb-1">Week 1: Foundations</h3>
+                    <!-- Day 1-7 summaries -->
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-primary">
+                        <p class="text-xs font-bold text-primary">JUNE 23 - JUNE 25</p>
+                        <h4 class="font-bold text-lg">React Renaissance</h4>
+                        <p class="text-sm mt-2">Revisiting React basics. Mastering hooks (useState, useEffect) and setting up the Vite environment.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-primary">
+                        <p class="text-xs font-bold text-primary">JUNE 26 - JUNE 29</p>
+                        <h4 class="font-bold text-lg">UI/UX Styling</h4>
+                        <p class="text-sm mt-2">Integrating Tailwind CSS and DaisyUI. Converting Figma designs into responsive landing pages.</p>
+                    </div>
+                </div>
+
+                <!-- Week 2 -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-secondary border-b-2 border-secondary pb-1">Week 2: Backend & DB</h3>
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-secondary">
+                        <p class="text-xs font-bold text-primary">JUNE 30 - JULY 04</p>
+                        <h4 class="font-bold text-lg">Express & Node.js</h4>
+                        <p class="text-sm mt-2">Building our first RESTful APIs. Understanding the request-response cycle and Postman testing.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-secondary">
+                        <p class="text-xs font-bold text-primary">JULY 05 - JULY 08</p>
+                        <h4 class="font-bold text-lg">MongoDB Schemas</h4>
+                        <p class="text-sm mt-2">Designing User and Message schemas with Mongoose. Setting up the MongoDB Atlas cloud cluster.</p>
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-secondary border-b-2 border-secondary pb-1">Week 3: Real-Time Magic</h3>
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-accent">
+                        <p class="text-xs font-bold text-primary">JULY 09 - JULY 12</p>
+                        <h4 class="font-bold text-lg">Socket.io Integration</h4>
+                        <p class="text-sm mt-2">The core challenge! Implementing WebSockets for instant message broadcasting and event handling.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl shadow-sm timeline-card border-l-4 border-accent">
+                        <p class="text-xs font-bold text-primary">JULY 13 - JULY 16</p>
+                        <h4 class="font-bold text-lg">Auth & Security</h4>
+                        <p class="text-sm mt-2">Securing routes with JWT. Implementing password hashing using Bcrypt.js for data safety.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Stretch -->
+            <div class="mt-12 bg-primary text-white p-8 rounded-3xl shadow-xl flex flex-col md:flex-row items-center gap-8">
+                <div class="flex-1">
+                    <h3 class="text-2xl font-bold mb-3">Week 4: Polishing (JULY 17 - JULY 22)</h3>
+                    <p class="opacity-90">
+                        Debugging socket disconnections, handling concurrent user loads, and optimizing React re-renders. Final testing of the Lost and Found system and the Chat platform. Successfully reached MVP (Minimum Viable Product).
+                    </p>
+                </div>
+                <div class="flex gap-4">
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent">100%</p>
+                        <p class="text-xs uppercase">Code Complete</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent">0</p>
+                        <p class="text-xs uppercase">Critical Bugs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacts & Key Learnings -->
+    <section id="learnings" class="max-w-6xl mx-auto py-20 px-6">
+        <h2 class="text-3xl font-bold text-primary text-center mb-16 underline decoration-accent underline-offset-8">Impact & Key Learnings</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-accent/20">
+                <h3 class="text-xl font-bold text-secondary mb-4 flex items-center gap-2">
+                    <i class="fas fa-rocket"></i> Impact of the Project
+                </h3>
+                <p class="text-customText leading-relaxed">
+                    By centralizing communication, this app serves as a real-time bridge for users. It demonstrates how modern web architecture can handle thousands of simultaneous events without lag. In a college environment like <strong>GNDEC</strong>, such a system could streamline student-faculty coordination effectively.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-accent/20">
+                <h3 class="text-xl font-bold text-secondary mb-4 flex items-center gap-2">
+                    <i class="fas fa-brain"></i> Key Learnings
+                </h3>
+                <ul class="space-y-2 text-customText">
+                    <li><i class="fas fa-star text-accent mr-2"></i><strong>MERN Synergy:</strong> Understood how JSON flows from DB to API to UI.</li>
+                    <li><i class="fas fa-star text-accent mr-2"></i><strong>Async mastery:</strong> Handling asynchronous Node.js operations and React states.</li>
+                    <li><i class="fas fa-star text-accent mr-2"></i><strong>Real-time logic:</strong> Managing rooms and broadcasting specifically via Socket.io.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-12 pb-6 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 mb-8">
+            <div>
+                <img src="https://appsc.gndec.ac.in/sites/default/files/gne_logo.png" alt="GNDEC" class="h-12 brightness-200 mb-4">
+                <p class="text-sm opacity-80">Guru Nanak Dev Engineering College, Ludhiana</p>
+                <p class="text-xs mt-2 italic">A Hub of Excellence and Innovation</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Quick Links</h4>
+                <ul class="text-sm space-y-2 opacity-80">
+                    <li><a href="#about" class="hover:text-accent">Project Details</a></li>
+                    <li><a href="#diary" class="hover:text-accent">Daily Logs</a></li>
+                    <li><a href="#learnings" class="hover:text-accent">Learnings</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Contact Developer</h4>
+                <p class="text-sm font-semibold">Jaspreet Singh</p>
+                <a href="https://www.linkedin.com/in/jaspreet-singh-b65000259/" target="_blank" class="flex items-center gap-2 text-accent mt-2 hover:underline">
+                    <i class="fab fa-linkedin"></i> LinkedIn Profile
+                </a>
+            </div>
+        </div>
+        <div class="text-center border-t border-white/20 pt-6 text-xs opacity-60">
+            &copy; 2024 Jaspreet Singh. Built with Passion & MERN Stack.
+        </div>
+    </footer>
+
+</body>
+</html>
